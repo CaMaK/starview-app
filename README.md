@@ -2,7 +2,7 @@
 
 Le tableau de bord de ton vaisseau, sur ta tablette ou ton téléphone, pour Star Citizen. En bêta.
 
-**[Télécharger StarView pour Windows](https://github.com/CaMaK/starview-app/releases/latest/download/StarView-Windows.zip)** (version 0.3.24, 258 Mo)
+**[Télécharger StarView pour Windows](https://github.com/CaMaK/starview-app/releases/latest/download/StarView-Windows.zip)** (version 0.3.25, 258 Mo)
 
 ## Installer
 1. Extrais l'archive, puis pose le dossier `StarView` dans ton dossier utilisateur Windows.
@@ -10,9 +10,9 @@ Le tableau de bord de ton vaisseau, sur ta tablette ou ton téléphone, pour Sta
 3. Avec ton compte, joue de partout : ouvre [starview.camak.fr/app](https://starview.camak.fr/app/) sur ton téléphone. En Wi-Fi, chez toi, aucun compte n'est nécessaire.
 
 ## Vérifier l'archive
-SHA-256 de la version 0.3.24 :
+SHA-256 de la version 0.3.25 :
 ```
-76b2245785eaee89264f50fe1ed5b736a7fe5683731c796c9024acb465ccb746
+e43732e22d4893aeb462361f54ed0f58607f942e092d55e3939494ae6f322763
 ```
 Sous Windows : `Get-FileHash StarView-Windows.zip` dans PowerShell.
 
